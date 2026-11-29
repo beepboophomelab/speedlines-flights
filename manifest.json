@@ -25,12 +25,33 @@
    "format": "tiles_v1",
    "needs_key": false,
    "enabled": false,
-   "for": [
-    "own"
+   "template": "https://displays.speedlines.uk/v1/{z}/{x}/{y}.json",
+   "zooms": [
+    9
    ],
-   "template": "https://displays.speedlines.uk/v1/b/{z}/{x}/{y}.json",
-   "z": 10,
-   "max_age_s": 60
+   "margin_nm": 0,
+   "max_tiles": 9,
+   "max_age_s": 90,
+   "auth_header": "X-Display-Key",
+   "key_url": "https://flights-api.speedlines.uk/v2/tile-key",
+   "coverage": [
+    [
+     52.2,
+     -3.7,
+     224
+    ],
+    [
+     53.9,
+     -6.8,
+     204
+    ],
+    [
+     57.9,
+     -3.8,
+     219
+    ]
+   ],
+   "status": "https://displays.speedlines.uk/v1/status.json"
   }
  ],
  "source_order": {
@@ -97,17 +118,17 @@
  "list": {
   "url": "https://flights.speedlines.uk/list.json",
   "sig": "https://flights.speedlines.uk/list.json.sig",
-  "version": "2026.11.25.0500",
-  "sha256": "6da9cef5c235c5ecf45ce446915a9d53a6efcf1d161afb4b5862a6eea1ea056e",
-  "bytes": 79945
+  "version": "2026.11.29.0500",
+  "sha256": "d7902a009f0f144f2dd4158026df345f35239245cc5dc07d58595b244fd37dc6",
+  "bytes": 80778
  },
  "lists": {
   "1": {
    "url": "https://flights.speedlines.uk/list.json",
    "sig": "https://flights.speedlines.uk/list.json.sig",
-   "version": "2026.11.25.0500",
-   "sha256": "6da9cef5c235c5ecf45ce446915a9d53a6efcf1d161afb4b5862a6eea1ea056e",
-   "bytes": 79945
+   "version": "2026.11.29.0500",
+   "sha256": "d7902a009f0f144f2dd4158026df345f35239245cc5dc07d58595b244fd37dc6",
+   "bytes": 80778
   }
  },
  "key_url": "https://flights.speedlines.uk/keys/",
@@ -116,6 +137,6 @@
   "css": "https://flights.speedlines.uk/fonts/fonts.css",
   "sri": "sha384-7HTA9qjgC6G52kNCXBGZkJzNOqYPI9uG1FmjqQY1DY7VbQc54xNlaI4l1gi2aMnx"
  },
- "version": "2026.11.25.0500-3844cce1",
- "published": "2026-11-25T11:13:44Z"
+ "version": "2026.11.29.0500-16056304",
+ "published": "2026-11-29T05:30:01Z"
 }
