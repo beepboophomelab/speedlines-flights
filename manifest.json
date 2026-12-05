@@ -96,7 +96,18 @@
   "register_url": "https://flights-api.speedlines.uk/v2/register",
   "every_s": 600
  },
- "firmware": {},
+ "firmware": {
+  "matrixportal-led": {
+   "beta": {
+    "version": "1.0.0",
+    "url": "https://flights.speedlines.uk/fw/matrixportal-led/1.0.0/firmware.bin",
+    "bytes": 1624960,
+    "sha256": "ca4da146e8ac534f6d8bd1d027a48bc4b2cad5e64df12882ac25474b637b4f4b",
+    "min_from": "1.0.0",
+    "sig": "30460221008bde73f82ab79e96ce4a3513206fd3c7e886cb3137ace63025616990cd91341f022100f825bef3d28bbe2d17f3d481a4294c3b6506563766d372762d7e3f01bf4b0505"
+   }
+  }
+ },
  "intervals": {
   "normal_s": 30,
   "close_s": 15,
@@ -138,6 +149,6 @@
   "css": "https://flights.speedlines.uk/fonts/fonts.css",
   "sri": "sha384-7HTA9qjgC6G52kNCXBGZkJzNOqYPI9uG1FmjqQY1DY7VbQc54xNlaI4l1gi2aMnx"
  },
- "version": "2026.12.05.1309-1ba83cee",
- "published": "2026-12-05T13:10:43Z"
+ "version": "2026.12.05.1309-a8b6ebb1",
+ "published": "2026-12-05T17:10:04Z"
 }
